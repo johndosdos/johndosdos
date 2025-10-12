@@ -6,6 +6,8 @@
 <p align="left">
   <img src="https://api.boot.dev/v1/users/public/faf3864c-62d5-4cc2-8e79-780a8578b4fe/thumbnail" >
 </p>
+
+> Curiosity. Perseverance. Ingenuity.
 <!--
 **johndosdos/johndosdos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
