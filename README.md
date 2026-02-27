@@ -1,7 +1,10 @@
 ## Hey, I'm John
 
-- ⚙️ I'm working on my app, [Chatter](https://github.com/johndosdos/chatter).
-- 📚 I'm taking courses on [boot.dev](https://www.boot.dev/).
+- What I'm currently working on: [Writing a KV store from scratch](https://github.com/johndosdos/dbZero).
+- I'm taking courses on [boot.dev](https://www.boot.dev/).
+
+### Projects
+- [Chatter](https://github.com/johndosdos/chatter), [dbZero](https://github.com/johndosdos/dbZero)
 
 <p align="left">
   <img src="https://api.boot.dev/v1/users/public/faf3864c-62d5-4cc2-8e79-780a8578b4fe/thumbnail" >
