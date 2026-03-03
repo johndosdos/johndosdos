@@ -5,10 +5,7 @@
 
 ### Projects
 - [Chatter](https://github.com/johndosdos/chatter), [dbZero](https://github.com/johndosdos/dbZero)
-
-<p align="left">
-  <img src="https://api.boot.dev/v1/users/public/faf3864c-62d5-4cc2-8e79-780a8578b4fe/thumbnail" >
-</p>
+<br>
 
 > Curiosity. Perseverance. Ingenuity.
 <!--
