@@ -1,7 +1,6 @@
 ## Hey, I'm John
 
-- What I'm currently working on: [Writing a KV store from scratch](https://github.com/johndosdos/dbZero).
-- I'm taking courses on [boot.dev](https://www.boot.dev/).
+- Currently taking a course on [Logging and Observability](https://www.boot.dev/).
 
 ### Projects
 - [Chatter](https://github.com/johndosdos/chatter), [dbZero](https://github.com/johndosdos/dbZero)
