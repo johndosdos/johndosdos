@@ -1,9 +1,9 @@
 ## Hey, I'm John
 
-- Currently taking a course on [Logging and Observability](https://www.boot.dev/).
+- Currently doing the [Protohackers challenges](https://protohackers.com/problems).
 
 ### Projects
-- [Chatter](https://github.com/johndosdos/chatter), [dbZero](https://github.com/johndosdos/dbZero)
+- [Chatter](https://github.com/johndosdos/chatter)
 <br>
 
 > Curiosity. Perseverance. Ingenuity.
