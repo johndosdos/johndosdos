@@ -2,9 +2,10 @@
 
 - Currently doing the [Protohackers challenges](https://protohackers.com/problems).
 
-### Projects
+<!-- ### Projects
 - [Chatter](https://github.com/johndosdos/chatter)
 <br>
+-->
 
 > Curiosity. Perseverance. Ingenuity.
 <!--
